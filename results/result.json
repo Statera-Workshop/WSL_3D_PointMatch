@@ -1,0 +1,17 @@
+{
+ "name": "wsl4_pointmatch",
+ "group": "P4_WSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the weak-label-only reference",
+ "metric": "val point mIoU (4 classes)",
+ "value": 0.5334,
+ "chance": 0.5001,
+ "first10_loss": 0.58754,
+ "last10_loss": 0.06033,
+ "gpu_h": 0.712,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 06:33",
+ "notes": "PointMatch (Wu et al. 2022): confident predictions of one view supervise the other view, votes shared inside super-points. Workshop: super-points are 1.6 x 1.6 x 1 m blocks; class IoU [0.968, 0.596, 0.304, 0.265], reference [0.963, 0.569, 0.258, 0.21]; 8000 steps, batch 8, 35147 labelled points; peak VRAM 6.4 GiB; seed 777"
+}
